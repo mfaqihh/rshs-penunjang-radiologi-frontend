@@ -28,8 +28,6 @@ export default defineNuxtConfig({
     },
   },
 
-  // Font di-download saat build lalu disajikan dari server sendiri,
-  // jadi tetap tampil di jaringan internal rumah sakit tanpa internet.
   fonts: {
     families: [
       {
@@ -58,8 +56,6 @@ export default defineNuxtConfig({
         preset: FilmPreset,
         options: {
           darkModeSelector: '.app-dark',
-          // Urutan layer ini membuat utility Tailwind selalu bisa menimpa
-          // gaya komponen PrimeVue tanpa perlu `!important`.
           cssLayer: {
             name: 'primevue',
             order: 'tailwind-base, primevue, tailwind-utilities',
