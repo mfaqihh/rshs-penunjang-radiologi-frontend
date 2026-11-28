@@ -1,0 +1,20 @@
+/*
+ * Urutan layer: base Tailwind -> PrimeVue -> utility Tailwind.
+ * Harus selaras dengan `cssLayer.order` di nuxt.config.ts.
+ */
+@layer tailwind-base, primevue, tailwind-utilities;
+
+@layer tailwind-base {
+  @tailwind base;
+}
+
+@layer tailwind-utilities {
+  @tailwind components;
+  @tailwind utilities;
+}
+
+body {
+  background-color: theme('colors.lightbox');
+  color: theme('colors.ink.DEFAULT');
+  -webkit-font-smoothing: antialiased;
+}
