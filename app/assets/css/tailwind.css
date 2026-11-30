@@ -1,7 +1,3 @@
-/*
- * Urutan layer: base Tailwind -> PrimeVue -> utility Tailwind.
- * Harus selaras dengan `cssLayer.order` di nuxt.config.ts.
- */
 @layer tailwind-base, primevue, tailwind-utilities;
 
 @layer tailwind-base {

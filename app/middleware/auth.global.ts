@@ -1,7 +1,4 @@
-/**
- * Penjaga halaman global. Halaman publik menandai diri dengan
- * `definePageMeta({ auth: false })`; semua halaman lain wajib login.
- */
+
 export default defineNuxtRouteMiddleware((to) => {
   const { isAuthenticated } = useAuth()
   const isPublic = to.meta.auth === false

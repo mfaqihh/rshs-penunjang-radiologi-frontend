@@ -1,10 +1,9 @@
 <script setup lang="ts">
-// Kerangka halaman dalam: sidebar tetap di layar lebar, laci (drawer) di layar sempit.
+
 const route = useRoute()
 const mobileNavOpen = ref(false)
 const sidebarCollapsed = ref(false)
 
-// Tutup laci setelah berpindah halaman.
 watch(
   () => route.path,
   () => {
